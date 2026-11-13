@@ -5,6 +5,7 @@ Crypto Currency
 [Tracking](https://metasleuth.io/)
 [How chain resistant to censorship/collusion](https://nakaflow.io/)
 [TRX](https://tronscan.org)
+[ARB](https://arbiscan.io)
 [ETH isBlackListed address](https://etherscan.io/token/0xdac17f958d2ee523a2206206994597c13d831ec7#readContract)
 [binance code](https://github.com/binance)
 [okx code](https://github.com/okx)

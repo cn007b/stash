@@ -29,6 +29,7 @@ Go is compiled, garbage-collected, concurrent, type-safe.
 [fultext search](https://github.com/blevesearch/bleve)
 [distributed tracing (zipkin-go)](https://zipkin.io/)
 [protocol for microservices](https://github.com/uber/tchannel)
+[go leak](https://github.com/uber-go/goleak)
 [golangci](https://golangci.com/)
 [security](https://github.com/securego/gosec)
 [covererage](https://gocover.io/) [![and](https://gocover.io/_badge/github.com/thepkg/strings)](https://gocover.io/github.com/thepkg/strings)

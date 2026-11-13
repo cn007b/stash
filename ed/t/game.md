@@ -35,20 +35,20 @@ prior to the registration of player account.
 2.5.3 It's ok to have more than one method of authentication being available for player to access their account.
 Passwords should be at least eight characters in length.
 
-2.5.4 After thirty minutes of inactivity on that Remote Player Device, or a period determined by the regulatory body,
+2.5.4 After thirty minutes of inactivity on that Remote Player Device, or period determined by the regulatory body,
 the player shall be required to re-authenticate to access their player account.
-Once every thirty days, or a period specified by the regulatory body, the player will be required
+Once every thirty days, or period specified by the regulatory body, the player will be required
 to provide full authentication on that device.
 
 2.5.6 The system shall provide confirmation/denial of every financial transaction initiated.
 Funds shall not be available for wagering until they are received from the issuer or the issuer provides.
 It shall not be possible to transfer funds between two player accounts.
 
-2.5.7 The System shall be able to provide a transaction log or account statement
-history to a player upon request.
+2.5.7 The System shall be able to provide transaction log or account statement
+history to player upon request.
 
 2.5.8 Player loyalty programs - are any programs that provide incentive awards for players, typically
-based on the volume of play or revenue received from a player.
+based on the volume of play or revenue received from player.
 
 2.6.2 Player Software shall contain sufficient information to identify the software and its version.
 
@@ -66,13 +66,13 @@ and be independent of the Remote Player Device.
 2.6.8 Where cookies are used, players shall be informed of the cookie use upon Player Software
 installation or during player registration.
 
-2.7.4 Where interactive gaming occurs over a public network, such as the internet,
+2.7.4 Where interactive gaming occurs over public network, such as the internet,
 System shall incorporate location detection service or application
 to reasonably detect and dynamically monitor the location of player attempting to play game.
 
 **2.8** Information to be maintained.
 
-2.8.1 The system shall provide a mechanism to export the data for the purposes of data analysis
+2.8.1 The system shall provide mechanism to export the data for the purposes of data analysis
 and auditing/verification (e.g., CSV, XLS).
 
 2.8.2 For each individual game played, the information to be maintained and backed up by System shall include:
@@ -87,7 +87,7 @@ contributions to progressive jackpots or incrementing jackpots,
 relevant location information,
 the current status of the game (in progress, complete, interrupted, cancelled, etc.),
 unique game cycle ID and/or gaming session ID,
-and more (@see doc).
+and more.
 
 2.8.3 For each individual game theme and paytable available for play, the information to be maintained and backed up shall include:
 date and time, unique player ID,
@@ -95,12 +95,12 @@ unique game theme/paytable ID, game configuration data,
 the number of games played;
 total value of all wagers, incentive credits wagered/won,
 subsequent wagers of intermediate winnings,
-total value paid as a result of winning wagers,
+total value paid as result of winning wagers,
 any incentive credits and/or prizes won, any progressive jackpots,
 total double-up/gamble amount played/wagered/won,
 total rake, commission, or fees collected,
 the current status of the game theme/paytable (active, disabled, decommissioned, etc.),
-and more (@see doc).
+and more.
 
 2.8.4 Contest/Tournament information to be maintained and backed up by the System shall include:
 date and time, unique player ID,
@@ -110,157 +110,174 @@ amount of entry fee collected, including any incentive credits,
 player scorings/rankings, amount of winnings paid,
 total rake, commission, or fees collected,
 current status of the contest/tournament (in progress, complete, interrupted, cancelled, etc.),
-and more (@see doc).
+and more.
 
 2.8.5 For each player account, the information to be maintained and backed up by the System shall include:
 unique player ID and username, PII,
 date and method of identity verification,
 date of player agreement to the operator’s terms and conditions and privacy policy,
 account details and current balance, including any incentive credits,
-all restricted incentive credits and incentive credits that have a possible expiration shall be maintained separately,
+all restricted incentive credits and incentive credits that have possible expiration shall be maintained separately,
 previous accounts, if any, and reason for de-activation,
 exclusions/limitations information as required by the regulatory body,
 financial transaction information, persistence game information,
 current status of the player account,
-and more (@see doc).
+and more.
 
 2.8.6 For Systems which support incentive awards that are redeemable for cash, wagering, or merchandise,
 the information to be maintained and backed up by the System shall include:
 unique incentive offer ID, date and time the incentive was made available,
 current balance, total amount issued/redeemed/expired, current status of the incentive,
-and more (@see doc).
+and more.
 
-2.8.7 Jackpot information (@see doc).
+2.8.7 Jackpot information.
 
 2.8.8 Significant event information to be maintained and backed up by the System shall include:
 significant periods of unavailability, large wins, system corrections, changes to incentive parameter,
-and more (@see doc).
+and more.
 
 2.8.9 For each user account, the information to be maintained and backed up by the System shall include:
 user identification,
 date and time the account was created/disabled/last access/last password change, current status,
-and more (@see doc).
+and more.
 
 **2.9** The System shall be capable of generating the information needed to compile reports as required by the regulatory body.
 
-2.9.2 Game performance reports (@see doc).
+2.9.2 Game performance reports.
 
-2.9.3 Operator liability reports (@see doc).
+2.9.3 Operator liability reports.
 
-2.9.4 Large jackpot payout reports (@see doc).
+2.9.4 Large jackpot payout reports.
 
 **3.1** Random Number Generator (RNG) requirements.
 
-3.3.1 The RNG used in the determination of game outcomes in a Gaming Platform shall be cryptographically strong.
+3.3.1 The RNG used in the determination of game outcomes in Gaming Platform shall be cryptographically strong.
 
 **4.1** Game requirements.
 
 **4.2** Player Interface.
 
-4.3.4 A player interface shall display the following information within a gaming session:
+4.3.4 player interface shall display the following information within gaming session:
 current funds available, denomination being played
 current wager amount and placement of all active wagers,
-and more (@see doc).
+and more.
 
 4.3.5 Depending on the implementation within the Gaming Platform,
-funds may be transferred from the player account balance to a credit meter for the gaming session.
+funds may be transferred from the player account balance to credit meter for the gaming session.
 Once play is complete the player shall have the option to transfer some or all of their funds
 back to their player account balance.
 
-4.4.3 Line Games.
+4.4.3 Line games.
 For multi-line games, the game shall provide summary display of the paylines
 that are available to form winning combinations, the bet multiplier shall be shown,
 the artwork shall indicate any rules and/or limitations, winning paylines shall be clearly discernible to the player.
 
-4.4.4 Card Games.
-At the start of each game and/or hand, the cards shall be drawn from a randomly shuffled deck(s).
+4.4.4 Card games.
+At the start of each game and/or hand, the cards shall be drawn from randomly shuffled deck(s).
 Cards once removed from the deck(s) shall not be returned to the deck(s) except as provided by the rules of the game.
 Card faces shall clearly display the card value and the suit.
 
-4.4.5 Poker Games.
+4.4.5 Poker games.
 The artwork shall provide clear indication of what variant of poker is being played and the rules that apply.
 Wild card rules shall be clearly explained in the help screens.
 
-4.4.6 Blackjack Games.
+4.4.6 Blackjack games.
 
 4.4.7 Roulette Games.
 The method of selecting individual wagers shall be explained by the game rules.
 The wager(s) already selected by the player shall be displayed on the screen.
 
-4.4.8 Dice Games.
+4.4.8 Dice games.
 
-4.4.9 Sports/Racing Games.
+4.4.9 Sports/racing games.
 
-4.4.10 Ball/Number Drawing Games.
+4.4.10 Ball/number drawing games.
 
-4.4.11 Keno/Bingo/Lottery Games.
+4.4.11 Keno/bingo/lottery games.
 
-4.4.12 Scratch Ticket Games.
+4.4.12 Scratch ticket games.
 
-4.4.13 Multi-Player Games.
+4.4.13 Multi-player games.
 
-**4.5** Game Outcome Using a Random Number Generator (RNG).
+**4.5** Game outcome using Random Number Generator (RNG).
 
-4.5.2 Game Selection Process.
+4.5.2 Game selection process.
 When making calls to the RNG, the game shall not limit the outcomes available for selection, except as provided for by game design.
-Any associated equipment used in conjunction with a Gaming Platform shall not influence or modify the behaviors of the game’s RNG.
+Any associated equipment used in conjunction with Gaming Platform shall not influence or modify the behaviors of the game’s RNG.
 
-**4.6.1** Game Fairness.
-Games shall not include any hidden source code that can be leveraged by a player.
-The final outcome of each game shall be displayed for a sufficient length of time that permits a player
+**4.6.1** Game fairness.
+Games shall not include any hidden source code that can be leveraged by player.
+The final outcome of each game shall be displayed for sufficient length of time that permits player
 a reasonable opportunity to verify the outcome of the game.
 
-4.6.2 Simulation of Physical Objects.
+4.6.2 Simulation of physical objects.
 
-4.6.3 Physics Engine.
-Games may utilize a “physics engine” which is specialized software that approximates or simulates a physical environment.
+4.6.3 Physics engine.
+Games may utilize “physics engine” which is specialized software that approximates or simulates physical environment.
 
-4.6.4 Live Game Correlation.
+4.6.4 Live game correlatiosn.
 
-4.6.5 Random Event Probability.
+4.6.5 Random event probability.
 
-4.7.1 Software Requirements for Percentage Payout.
+4.7.1 Software requirements for percentage payout.
 
 4.7.3 Odds.
 
-**4.8** Bonus/Feature Requirements.
+**4.8** Bonus/feature requirements.
 
-4.8.1 Bonus/Feature Games.
-The game shall make it clear to the player that they are in a bonus/feature mode.
+4.8.1 Bonus/feature games.
+The game shall make it clear to the player that they are in bonus/feature mode.
 
-4.8.2 Games which offer a bonus/feature which requires player selection or interaction
+4.8.2 Games which offer bonus/feature which requires player selection or interaction
 are prohibited from automatically making selections or initiating the bonus/feature.
 
-4.8.3 If a bonus/feature in progress requires extra funds to be wagered in order to continue,
+4.8.3 If bonus/feature in progress requires extra funds to be wagered in order to continue,
 the player shall be provided an opportunity not to participate.
 
 4.8.4 Community bonuses shall contain an appropriate description of the rules governing each community bonus.
 
 4.8.5 Double-Up/Gamble Features (Triple-Up, Take-or-Risk) instructions shall be fully disclosed.
-The player shall have a choice as to whether or not they want to participate in the double-up/gamble feature.
+The player shall have choice as to whether or not they want to participate in the double-up/gamble feature.
 
-4.8.6 A mystery award is an award paid by a game that is not associated with a specific paytable combination.
+4.8.6 mystery award is an award paid by game that is not associated with specific paytable combination.
 
-**4.9** Alternative Game Modes
+**4.9** Alternative game modes
 
-4.9.1 Free Play Mode.
+4.9.1 Free play mode.
 
-4.9.2 Autoplay Mode.
+4.9.2 Autoplay mode.
 
-4.9.3 Tournament Mode.
+4.9.3 Tournament mode.
 
-**4.10** Games with Skill. Skill means the human attributes of a player such as:
+**4.10** Games with Skill. Skill means the human attributes of player such as:
 knowledge, dexterity, visual recognition, logic, memory, reaction, strength, agility, athleticism,
 hand-to-eye coordination, numerical and/or lexical ability, or any other ability or expertise relevant to game play.
 
-4.10.2 Display for Games with Skill.
+4.10.2 Display for games with Skill.
 
-4.10.3 Virtual Opponent.
+4.10.3 Virtual opponent.
 
-4.10.4 Outcome for Games with Skill.
+4.10.4 Outcome for games with Skill.
 
-**4.11** Peer-to-Peer (P2P) Gaming.
+**4.11** Peer-to-Peer (P2P) gaming.
 
-**4.12** Persistence Games.
+**4.12** Persistence games.
 
-**4.13** Progressive Jackpots and Incrementing Jackpots.
+**4.13** Progressive jackpots and incrementing jackpots.
+
+**4.15.1** Game disable.
+
+When game or gaming activity is disabled by the Gaming Platform
+while game is in progress, all players playing that game shall be permitted to conclude their current game in play
+(i.e., bonus rounds, double-up/gamble and other game features related to the wager shall be fully concluded
+right away or the next time that game becomes available to the player).
+
+**4.18.2** Live game information.
+
+**A.3.5** Personally Identifiable Information (PII) security.
+
+**A.5.1** Gaming rules.
+
+**A.8.2** Anti-Money Laundering (AML) monitoring.
+
+**B.3.1** Data security.
