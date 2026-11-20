@@ -4,6 +4,10 @@ History of MongoDB
 [versions](https://github.com/mongodb/mongo/tags)
 [info](https://www.mongodb.com/evolved)
 
+#### 9.0
+
+* Performance improvements.
+
 #### 8.0
 
 * Performance improvements (bulk writes, horizontal scaling, etc).
