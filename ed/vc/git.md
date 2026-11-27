@@ -16,6 +16,10 @@ git config user.name "V.K."
 git config user.email "cn007b@gmail.com"
 git commit --amend --author="V.K. <cn007b@gmail.com>"
 
+ls | while read -r d; do
+  echo "\n===> $d" && cd $d && git ss && git p && cd -
+done
+
 
 
 export GIT_TRACE_PACKET=1
