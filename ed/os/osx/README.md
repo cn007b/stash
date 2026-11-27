@@ -44,6 +44,8 @@ sysctl -n hw.ncpu
 $HOME/Library/Caches # cache dir
 
 ls /usr/local/bin
+
+say -f in.txt -o out.aiff
 ````
 
 Colorize CLI:
