@@ -1,6 +1,8 @@
 Claude
 -
 
+[docs](https://platform.claude.com/docs/en/intro)
+
 ````sh
 ~/.claude/agents/  # for all projects
 .claude/agents/    # for project
