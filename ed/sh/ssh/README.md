@@ -23,6 +23,7 @@ locate sshd_config
 
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/id_rsa
+ssh-add -l
 ssh-add -D # delete keys from agent
 vim /etc/ssh/sshd_config
 

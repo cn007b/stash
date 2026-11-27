@@ -30,6 +30,14 @@ Mind Traps:
   **To stop this effect no need to complete task, just write plan how to complete it**.
 * Paradox of choice: having many choices may be worse than having couple choices.
 
+Uncertainty:
+1. Reframe question "what if" into "what will I do if".
+2. Don't focus on things you can't affect. Focus on things you can affect.
+3. Plan for various possibilities.
+4. Be agile.
+5. Do exercises, clear stress, do meditation, relax. Talk to someone you trust: "problem shared is a problem halved".
+6. Make your own aspirations, not expectations.
+
 Logical Reasoning:
 * Inductive (research, find facts, more facts, etc).
 * Deductive.
