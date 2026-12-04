@@ -210,6 +210,11 @@ Columns:
 
 #### Architecture characteristics
 
+Architectural characteristic categories:
+* Operational (availability, scalability, responsiveness, etc.).
+* Process (maintainability, extensibility, testability, deployability, etc.).
+* Structural (modularity, portability, interoperability, abstraction, etc.).
+
 Identify no more than 7 driving characteristics.
 Pick the top 3 characteristics (in any order).
 Implicit characteristics can become driving characteristics if they are critical concerns.
@@ -234,10 +239,10 @@ Add 7 additional characteristics that weren't considered as important, as list o
 **Recoverability** - ability of system to start where it left off in the event of system crash.
 
 Implicit:
-**security** - ability of system to restrict access to sensitive information or functionality.
-**maintainability** - level of effort required to locate and apply changes to system.
-**observability** - ability of system to make available and stream metrics (performance, uptime, response times, etc.).
-**feasibility** - taking into account timeframes/budgets/developer skills when making architectural choices.
+**Security** - ability of system to restrict access to sensitive information or functionality.
+**Maintainability** - level of effort required to locate and apply changes to system.
+**Observability** - ability of system to make available and stream metrics (performance, uptime, response times, etc.).
+**Feasibility** - taking into account timeframes/budgets/developer skills when making architectural choices.
 
 All:
 * Accessibility.

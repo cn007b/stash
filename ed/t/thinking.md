@@ -16,6 +16,14 @@ Design thinking:
 * Test.
 * Repeat.
 
+To check that your product/idea is needed - ask:
+* Who will use it?
+* What exactly will use?
+* How will use it?
+* Where will use it?
+* When will use it?
+* Why will use it?
+
 Mind Traps:
 * Cognitive dissonance: 1 - desire & 2 - opposite thought, as excuse.
 * Spotlight effect: when you're thinking that all observing you.
