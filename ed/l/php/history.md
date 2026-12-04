@@ -10,7 +10,7 @@ http://php.net/manual/en/appendices.php
 #### php 8.1.x
 
 * Enumerations (`enum`).
-* Fibers (multi-taaking).
+* Fibers (multi-tasking).
 * Final class constants.
 * `never` type.
 * Intersection types.

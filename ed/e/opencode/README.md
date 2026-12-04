@@ -2,5 +2,5 @@ OpenCode
 -
 
 ````sh
-~/.config/opencode/opencode.json
+ls ~/.config/opencode/opencode.json
 ````

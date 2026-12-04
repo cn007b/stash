@@ -4,10 +4,14 @@ JetBrains
 [GoLand](https://www.jetbrains.com/help/go/getting-started.html)
 [http-client](https://examples.http-client.intellij.net/)
 
+````sh
+subl /Users/$USER/Library/Application\ Support/JetBrains/GoLand2026.3/options/recentProjects.xml
+subl /Users/$USER/Library/Application\ Support/JetBrains/WebStorm2026.2/options/recentProjects.xml
+````
+
 Inlay Hints: Usages, Code author.
 
 Live templates:
-
 ````sh
 # php
 d1 - file_put_contents('/tmp/debug.log', var_export($END$, 1)."\n", FILE_APPEND); /// tail -f /tmp/debug.log
@@ -50,12 +54,7 @@ Keys:
 
 #### GoLand
 
-[File Watchers](https://monosnap.com/file/HHVwIfCi5rwezBvUx3tEftZdU5icCh):
-
-````sh
-ls /Users/$USER/Library/Application\ Support/JetBrains/GoLand2024.3/options/recentProjects.xml
-````
-
+[File watchers](https://monosnap.com/file/HHVwIfCi5rwezBvUx3tEftZdU5icCh):
 ````sh
 # go fmt
 $GoExecPath$

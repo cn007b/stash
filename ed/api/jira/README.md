@@ -10,6 +10,10 @@ Jira
 git commit -m "PRJ-1273: Some comment."
 ````
 
+````sh
+acli # shell tool
+````
+
 ````sql
 -- JQL
 

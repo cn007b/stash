@@ -16,7 +16,7 @@ PEAR - PHP Extension and Application Repository.
 PECL - Php extension community library.
 SPL - Standard PHP Library.
 
-[doc](http://php.net/)
+[docs](http://php.net/)
 [developer](http://www.phpdeveloper.org)
 [git](http://git.php.net)
 [functions](http://php.net/manual/en/funcref.php)

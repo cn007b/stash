@@ -5,7 +5,7 @@ NodeJS
 *v0.10.26*
 Since 2009.
 
-[doc](https://nodejs.org/en/)
+[docs](https://nodejs.org/en/)
 [compatibility tables](http://node.green/)
 [jsdoc](http://usejsdoc.org/) `node_modules/.bin/jsdoc -r src -d docs`.
 [https](https://github.com/cn007b/my/blob/master/ed/nodejs.express/examples/coursera.passport/bin/www#L42)
