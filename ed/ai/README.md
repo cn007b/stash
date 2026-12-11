@@ -18,19 +18,33 @@ Neuro-Linguistic Programming (NLP).
 Optimal Brain Damage (OBD).
 
 Large Language Model (LLM) -  ChatGPT, Microsoft Copilot, Gemini, Meta Llama.
+LLM needs (scaling laws):
+* Algorithms (neural networks, transformers).
+* Data (articles, websites, code).
+* Computation (GPU, TPU, etc.).
 
 GPT (Generative Pre-trained Transformer) - autoregressive language model
 that uses DL to produce human-like text.
 
 Gen AI - generates new data that mirrors the training set.
 
-MCP (Model Context Protocol) - standard to streamline & standardize how LLMs interact with external tools, systems, etc.
+AI Fluency framework - educational framework for working with AI effectively.
+Core competencies:
+* Delegation:
+  Decide what work to do yourself and what to give to AI.
+  Define goals, OKRs, acceptance criterias.
+  Define which models to use, and which platform capabilities to utilize.
+* Description:
+  Communicating clearly with the AI.
+  Describe the process you want it to follow, how to behave (tone, role, etc), and the expected output.
+* Discernment:
+  Critically evaluate what the AI returns, its reasoning, is it solving problem, etc.
+* Diligence:
+  Taking responsibility for how you use AI.
+  Think about security and policies.
+  Think what level of details is needed.
 
-Agentic AI - system which can plan, decide and act,
-based on understanding of environment, constraints, and desired outcomes.
-Examples: autonomous vehicles, robotic process automation, game-playing AI, etc.
-Concerns: safety, ethics, control.
-
-Non-Agentic AI (passive AI) - provides outputs or predictions in response to inputs,
-without taking further actions.
-Examples: ML model predicting house prices - just predict without any action.
+Ways of interacting with AI:
+* Automation - AI performs specific task you define.
+* Augmentation - AI work as thinking partners, iterating together.
+* Agency - configure the AI to act independently on your behalf.

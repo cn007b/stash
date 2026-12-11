@@ -5,6 +5,12 @@ Prompt - straightforward question or instruction given to AI system.
 Meta prompt - instruction that guides how AI should respond (context, output format).
 Mega prompt - large, detailed prompt, with extensive information and comprehensive details to guide AI system.
 
+Ask the AI for help:
+I'm not sure how to phrase my request to get the best result.
+Can you help me craft and effective prompt for this?
+
+Before prompt start - ask AI to build context around the problem you trying to solveю
+
 Flow:
 * Start with decomposition.
 * Provide simple, clear and complete instructions. Assign role and audience.
@@ -13,6 +19,14 @@ Flow:
 * Specify output format.
 * Use output indicators. Clarify questions.
 * Control model response with inference parameters.
+
+Framework:
+* Provide context.
+* Offer examplex.
+* Specify output.
+* Breakdown complex tasks.
+* Give the AI space to think (before answering, please tnink through this problem carefully).
+* Define roles.
 
 System architecture methodology:
 * RAG (Retrieval-Augmented Generation) - technique to enhance performance of LLMs

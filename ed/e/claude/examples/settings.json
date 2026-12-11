@@ -1,0 +1,75 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(.env*)", "Read(./secrets/**)",
+      "WebFetch", "Bash(curl *)", "Bash(wget *)"
+    ],
+    "allow": [
+      "Bash(git status *)", "Bash(git add *)", "Bash(git commit *)",
+      "Bash(make build)", "Bash(make test)", "Bash(make lint)"
+    ],
+    "disableBypassPermissionsMode": "disable"
+  },
+  "allowManagedPermissionRulesOnly": true,
+  "disableAutoMode": "disable",
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "autoAllowBashIfSandboxed": false,
+    "enableWeakerNestedSandbox": false,
+    "enableWeakerNetworkIsolation": false,
+    "allowAppleEvents": false,
+    "allowNestedUserNamespaces": false,
+    "network": {
+      "allowedDomains": ["git.internal.example.com", "registry.npmjs.org"],
+      "allowManagedDomainsOnly": true,
+      "allowAllUnixSockets": false,
+      "allowLocalBinding": false
+    },
+    "filesystem": { "allowManagedReadPathsOnly": true },
+    "credentials": {
+      "files": [
+        { "path": "~/.ssh", "mode": "deny" },
+        { "path": "~/.aws/credentials", "mode": "deny" }
+      ],
+      "envVars": [ { "name": "GITHUB_TOKEN", "mode": "deny" } ]
+    }
+  },
+  "allowManagedHooksOnly": true,
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__.*__release$",
+        "hooks": [
+          { "type": "command",
+            "command": "/opt/example-corp/claude-hooks/release-gate.sh",
+            "args": [],
+            "onFailure": "block" }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "file=$(jq -r '.tool_input.file_path') && npx prettier --write --ignore-unknown -- \"$file\""
+          }
+        ]
+      }
+    ]
+  },
+  "disableSideloadFlags": true,
+  "strictPluginOnlyCustomization": ["skills", "agents"],
+  "allowManagedMcpServersOnly": true,
+  "allowedMcpServers": [
+    { "serverUrl": "https://deploy.example.com/*" }
+  ],
+  "strictKnownMarketplaces": [
+    { "source": "github", "repo": "example-corp/approved-plugins" }
+  ],
+  "syncClaudeAiPlugins": false,
+  "requiredMinimumVersion": "2.1.309"
+}
