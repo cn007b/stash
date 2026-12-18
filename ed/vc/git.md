@@ -289,6 +289,7 @@ git submodule update --remote --recursive
     l   = log --pretty=format:\"%h %ad | [%an] %s%d\" --graph --date=short --no-merges
     lg  = log --pretty=format:\"%h %ad | [%an] %s%d\" --graph --date=short
     f   = fetch origin
+    ft  = fetch --tags
     p   = pull --ff-only
     pr  = pull --rebase
     po  = pull origin

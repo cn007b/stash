@@ -42,7 +42,7 @@ Uncertainty:
 1. Reframe question "what if" into "what will I do if".
 2. Don't focus on things you can't affect. Focus on things you can affect.
 3. Plan for various possibilities.
-4. Be agile.
+4. Be agile, and focus on present.
 5. Do exercises, clear stress, do meditation, relax. Talk to someone you trust: "problem shared is a problem halved".
 6. Make your own aspirations, not expectations.
 

@@ -315,6 +315,8 @@ kubectl get pods -o json
 kubectl get pods -o jsonpath='{.items[*].metadata.name}'
 
 kubectl get jobs
+kubectl get jobs -o jsonpath='{.items[*].metadata.name}'
+kubectl get jobs -l my_label=my_value
 kubectl delete job $job
 
 kubectl -n=$ns describe pod $p

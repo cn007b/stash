@@ -27,3 +27,7 @@ while [ $i -ne 100 ]; do;
 done
 
 ````
+
+````sh
+glab auth status
+````

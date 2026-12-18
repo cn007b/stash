@@ -131,10 +131,14 @@ a2  ARRAY<STRING(50)>
 
 SELECT 2 IN UNNEST(ARRAY_CONCAT([1, 2], [3, 4])) in_array;
 
+
+CURRENT_TIMESTAMP() -- for TIMESTAMP datatype
 ````
 
 ````sql
 SELECT t.json_data.field_name
 FROM my_table t
-WHERE JSON_VALUE(t.json_data.field_name) = 'value'
+WHERE
+JSON_QUERY(t.json_data, '$.field_name') is not null
+AND JSON_VALUE(t.json_data.field_name) = 'value'
 ````
